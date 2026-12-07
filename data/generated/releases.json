@@ -610,6 +610,13 @@
         "date": "2026-05-22",
         "kind": "patch",
         "url": "https://github.com/AcademySoftwareFoundation/MaterialX/releases/tag/v1.39.5"
+      },
+      {
+        "version": "1.39.6",
+        "tag": "v1.39.6",
+        "date": "2026-12-02",
+        "kind": "patch",
+        "url": "https://github.com/AcademySoftwareFoundation/MaterialX/releases/tag/v1.39.6"
       }
     ]
   }
