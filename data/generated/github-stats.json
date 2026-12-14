@@ -1,13 +1,13 @@
 {
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "repos": {
     "AcademySoftwareFoundation/MaterialX": {
       "fullName": "AcademySoftwareFoundation/MaterialX",
       "url": "https://github.com/AcademySoftwareFoundation/MaterialX",
       "description": "MaterialX is an open standard for the exchange of rich material and look-development content across applications and renderers.",
-      "stars": 2324,
-      "forks": 474,
-      "openIssues": 338,
+      "stars": 2329,
+      "forks": 477,
+      "openIssues": 344,
       "license": "Apache-2.0",
       "language": "C++",
       "topics": [
@@ -20,13 +20,12 @@
       ],
       "archived": false,
       "createdAt": "2017-07-05",
-      "pushedAt": "2026-12-05",
+      "pushedAt": "2026-12-12",
       "latestRelease": {
         "tag": "v1.39.6",
         "date": "2026-12-02"
       },
       "weeklyCommits": [
-        5,
         2,
         4,
         2,
@@ -77,6 +76,7 @@
         0,
         4,
         2,
+        1,
         1
       ]
     },
@@ -84,9 +84,9 @@
       "fullName": "AcademySoftwareFoundation/OpenPBR",
       "url": "https://github.com/AcademySoftwareFoundation/OpenPBR",
       "description": "Specification and reference implementation for the OpenPBR Surface shading model",
-      "stars": 852,
+      "stars": 858,
       "forks": 47,
-      "openIssues": 65,
+      "openIssues": 67,
       "license": "Apache-2.0",
       "language": "CSS",
       "topics": [
@@ -122,7 +122,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -153,6 +152,7 @@
         0,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -164,8 +164,8 @@
       "url": "https://github.com/AcademySoftwareFoundation/OpenShadingLanguage",
       "description": "Advanced shading language for production GI renderers",
       "stars": 2354,
-      "forks": 422,
-      "openIssues": 86,
+      "forks": 424,
+      "openIssues": 85,
       "license": "BSD-3-Clause",
       "language": "C++",
       "topics": [
@@ -187,7 +187,6 @@
         "date": "2026-12-04"
       },
       "weeklyCommits": [
-        3,
         0,
         0,
         2,
@@ -238,7 +237,8 @@
         7,
         15,
         5,
-        5
+        5,
+        0
       ]
     },
     "Activision/io_blender_mtlx": {
@@ -256,7 +256,6 @@
       "pushedAt": "2026-10-16",
       "latestRelease": null,
       "weeklyCommits": [
-        0,
         0,
         0,
         0,
@@ -301,6 +300,7 @@
         4,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -386,21 +386,20 @@
       "fullName": "adobe/USD-Fileformat-plugins",
       "url": "https://github.com/adobe/USD-Fileformat-plugins",
       "description": "A collection of USD fileformat plugins",
-      "stars": 402,
+      "stars": 403,
       "forks": 44,
-      "openIssues": 23,
+      "openIssues": 24,
       "license": null,
       "language": "C++",
       "topics": [],
       "archived": false,
       "createdAt": "2023-07-21",
-      "pushedAt": "2026-07-20",
+      "pushedAt": "2026-12-14",
       "latestRelease": {
         "tag": "2026.07",
         "date": "2026-07-20"
       },
       "weeklyCommits": [
-        0,
         0,
         0,
         0,
@@ -432,6 +431,7 @@
         0,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -490,7 +490,6 @@
         0,
         0,
         0,
-        0,
         32,
         29,
         30,
@@ -536,6 +535,7 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
@@ -545,7 +545,7 @@
       "description": "OpenUSD plugin for 3ds Max",
       "stars": 99,
       "forks": 7,
-      "openIssues": 10,
+      "openIssues": 13,
       "license": null,
       "language": "C++",
       "topics": [
@@ -561,7 +561,6 @@
         "date": "2026-11-19"
       },
       "weeklyCommits": [
-        0,
         0,
         0,
         0,
@@ -612,6 +611,7 @@
         0,
         3,
         0,
+        0,
         0
       ]
     },
@@ -619,9 +619,9 @@
       "fullName": "Autodesk/arnold-usd",
       "url": "https://github.com/Autodesk/arnold-usd",
       "description": "Arnold components for USD",
-      "stars": 287,
+      "stars": 289,
       "forks": 69,
-      "openIssues": 150,
+      "openIssues": 108,
       "license": "NOASSERTION",
       "language": "Python",
       "topics": [
@@ -634,13 +634,12 @@
       ],
       "archived": false,
       "createdAt": "2019-11-06",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-10",
       "latestRelease": {
         "tag": "Arnold-7.5.4.0",
         "date": "2026-10-29"
       },
       "weeklyCommits": [
-        0,
         6,
         0,
         0,
@@ -691,14 +690,15 @@
         10,
         3,
         11,
-        5
+        5,
+        14
       ]
     },
     "Autodesk/Aurora": {
       "fullName": "Autodesk/Aurora",
       "url": "https://github.com/Autodesk/Aurora",
       "description": "Real-time GPU path tracing with an OpenUSD Hydra render delegate",
-      "stars": 628,
+      "stars": 632,
       "forks": 61,
       "openIssues": 22,
       "license": "Apache-2.0",
@@ -757,8 +757,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -778,19 +778,18 @@
       "description": "A Maya plugin that replaces the main Maya viewport with a Hydra viewer.",
       "stars": 98,
       "forks": 17,
-      "openIssues": 18,
+      "openIssues": 31,
       "license": null,
       "language": "Wolfram Language",
       "topics": [],
       "archived": false,
       "createdAt": "2023-10-25",
-      "pushedAt": "2026-12-04",
+      "pushedAt": "2026-12-14",
       "latestRelease": {
         "tag": "v0.8.3",
         "date": "2026-11-18"
       },
       "weeklyCommits": [
-        5,
         6,
         1,
         0,
@@ -841,28 +840,28 @@
         9,
         11,
         15,
-        6
+        6,
+        0
       ]
     },
     "Autodesk/maya-usd": {
       "fullName": "Autodesk/maya-usd",
       "url": "https://github.com/Autodesk/maya-usd",
       "description": "A common USD (Universal Scene Description) plugin for Autodesk Maya",
-      "stars": 919,
+      "stars": 920,
       "forks": 233,
-      "openIssues": 354,
+      "openIssues": 359,
       "license": null,
       "language": "Wolfram Language",
       "topics": [],
       "archived": false,
       "createdAt": "2019-07-25",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "latestRelease": {
         "tag": "v0.38.0",
         "date": "2026-11-18"
       },
       "weeklyCommits": [
-        65,
         45,
         0,
         0,
@@ -913,15 +912,16 @@
         34,
         45,
         38,
-        15
+        15,
+        3
       ]
     },
     "blender/blender": {
       "fullName": "blender/blender",
       "url": "https://github.com/blender/blender",
       "description": "Official mirror of Blender",
-      "stars": 23212,
-      "forks": 3815,
+      "stars": 23608,
+      "forks": 3880,
       "openIssues": 0,
       "license": "NOASSERTION",
       "language": "C++",
@@ -935,10 +935,9 @@
       ],
       "archived": false,
       "createdAt": "2019-10-09",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "latestRelease": null,
       "weeklyCommits": [
-        227,
         212,
         50,
         76,
@@ -968,7 +967,7 @@
         258,
         241,
         301,
-        162,
+        163,
         154,
         122,
         163,
@@ -986,18 +985,19 @@
         296,
         401,
         339,
-        178,
-        219,
-        213,
-        233
+        181,
+        225,
+        215,
+        256,
+        297
       ]
     },
     "blender/cycles": {
       "fullName": "blender/cycles",
       "url": "https://github.com/blender/cycles",
       "description": "The Cycles Render Engine - official mirror",
-      "stars": 690,
-      "forks": 163,
+      "stars": 697,
+      "forks": 171,
       "openIssues": 5,
       "license": "Apache-2.0",
       "language": "C++",
@@ -1006,10 +1006,9 @@
       ],
       "archived": false,
       "createdAt": "2022-02-15",
-      "pushedAt": "2026-11-16",
+      "pushedAt": "2026-12-08",
       "latestRelease": null,
       "weeklyCommits": [
-        11,
         5,
         1,
         8,
@@ -1060,14 +1059,15 @@
         13,
         1,
         0,
-        0
+        0,
+        7
       ]
     },
     "ColinKennedy/USD-Cookbook": {
       "fullName": "ColinKennedy/USD-Cookbook",
       "url": "https://github.com/ColinKennedy/USD-Cookbook",
       "description": "USD Example Projects",
-      "stars": 695,
+      "stars": 693,
       "forks": 91,
       "openIssues": 3,
       "license": "MIT",
@@ -1170,7 +1170,6 @@
         0,
         0,
         0,
-        0,
         4,
         0,
         0,
@@ -1215,6 +1214,7 @@
         2,
         2,
         3,
+        0,
         0
       ]
     },
@@ -1222,7 +1222,7 @@
       "fullName": "DigitalProductionExampleLibrary/OpenPBRShaderPlayground",
       "url": "https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground",
       "description": "A MaterialX and OpenUSD asset created by Adobe to demonstrate a modern look-development approach using the OpenPBR Surface shading model",
-      "stars": 59,
+      "stars": 60,
       "forks": 10,
       "openIssues": 9,
       "license": "NOASSERTION",
@@ -1236,7 +1236,6 @@
         "date": "2026-09-03"
       },
       "weeklyCommits": [
-        0,
         0,
         0,
         0,
@@ -1287,6 +1286,7 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
@@ -1294,7 +1294,7 @@
       "fullName": "dreamworksanimation/usdmanager",
       "url": "https://github.com/dreamworksanimation/usdmanager",
       "description": "USD Manager",
-      "stars": 349,
+      "stars": 350,
       "forks": 65,
       "openIssues": 7,
       "license": "Apache-2.0",
@@ -1378,21 +1378,20 @@
       "fullName": "GafferHQ/gaffer",
       "url": "https://github.com/GafferHQ/gaffer",
       "description": "Gaffer is a node-based application for lookdev, lighting and automation",
-      "stars": 1118,
-      "forks": 228,
-      "openIssues": 377,
+      "stars": 1120,
+      "forks": 229,
+      "openIssues": 382,
       "license": "BSD-3-Clause",
       "language": "Python",
       "topics": [],
       "archived": false,
       "createdAt": "2013-03-27",
-      "pushedAt": "2026-12-05",
+      "pushedAt": "2026-12-14",
       "latestRelease": {
-        "tag": "1.7.8.0",
-        "date": "2026-11-30"
+        "tag": "1.7.8.1",
+        "date": "2026-12-08"
       },
       "weeklyCommits": [
-        19,
         11,
         0,
         0,
@@ -1410,8 +1409,8 @@
         57,
         17,
         48,
-        33,
-        37,
+        34,
+        38,
         38,
         29,
         17,
@@ -1440,10 +1439,11 @@
         35,
         43,
         55,
-        46,
+        48,
         49,
         19,
-        24
+        32,
+        22
       ]
     },
     "google/hdmitsuba": {
@@ -1452,7 +1452,7 @@
       "description": "USD Hydra delegate for Mitsuba 3",
       "stars": 93,
       "forks": 12,
-      "openIssues": 6,
+      "openIssues": 0,
       "license": "Apache-2.0",
       "language": "C++",
       "topics": [
@@ -1463,13 +1463,12 @@
       ],
       "archived": false,
       "createdAt": "2026-06-07",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "latestRelease": {
         "tag": "v0.1.0",
         "date": "2026-06-28"
       },
       "weeklyCommits": [
-        0,
         0,
         0,
         0,
@@ -1520,7 +1519,8 @@
         45,
         16,
         62,
-        17
+        19,
+        28
       ]
     },
     "google/usd_from_gltf": {
@@ -1749,21 +1749,20 @@
       "fullName": "isaac-sim/IsaacSim",
       "url": "https://github.com/isaac-sim/IsaacSim",
       "description": "NVIDIA Isaac Sim™ is an open-source application on NVIDIA Omniverse for developing, simulating, and testing AI-driven robots in realistic virtual environments.",
-      "stars": 4597,
+      "stars": 4638,
       "forks": 612,
-      "openIssues": 118,
+      "openIssues": 106,
       "license": "NOASSERTION",
       "language": "Python",
       "topics": [],
       "archived": false,
       "createdAt": "2025-05-28",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-08",
       "latestRelease": {
         "tag": "v6.2.0",
         "date": "2026-10-14"
       },
       "weeklyCommits": [
-        0,
         1,
         0,
         0,
@@ -1814,7 +1813,8 @@
         1,
         1,
         0,
-        0
+        0,
+        1
       ]
     },
     "jakethorn/ShadingLanguageX": {
@@ -1835,7 +1835,6 @@
         "date": "2026-11-15"
       },
       "weeklyCommits": [
-        0,
         0,
         0,
         2,
@@ -1886,6 +1885,7 @@
         10,
         1,
         1,
+        0,
         0
       ]
     },
@@ -1893,7 +1893,7 @@
       "fullName": "lighttransport/LightUSD",
       "url": "https://github.com/lighttransport/LightUSD",
       "description": "LightUSD is a full-featured, dependency-free, lightweight USD library written in C++17",
-      "stars": 745,
+      "stars": 749,
       "forks": 84,
       "openIssues": 0,
       "license": "NOASSERTION",
@@ -1908,13 +1908,12 @@
       ],
       "archived": false,
       "createdAt": "2020-04-14",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-13",
       "latestRelease": {
         "tag": "v1.0.0",
         "date": "2026-11-09"
       },
       "weeklyCommits": [
-        20,
         14,
         16,
         22,
@@ -1965,6 +1964,7 @@
         249,
         142,
         46,
+        104,
         39
       ]
     },
@@ -2043,9 +2043,9 @@
       "fullName": "matiascodesal/awesome-openusd",
       "url": "https://github.com/matiascodesal/awesome-openusd",
       "description": "A curated list of awesome Universal Scene Description (OpenUSD) resources and projects",
-      "stars": 710,
-      "forks": 54,
-      "openIssues": 0,
+      "stars": 712,
+      "forks": 56,
+      "openIssues": 2,
       "license": null,
       "language": null,
       "topics": [
@@ -2057,10 +2057,9 @@
       ],
       "archived": false,
       "createdAt": "2022-05-14",
-      "pushedAt": "2026-11-27",
+      "pushedAt": "2026-12-12",
       "latestRelease": null,
       "weeklyCommits": [
-        0,
         0,
         0,
         0,
@@ -2111,16 +2110,17 @@
         0,
         2,
         1,
-        0
+        0,
+        1
       ]
     },
     "mrdoob/three.js": {
       "fullName": "mrdoob/three.js",
       "url": "https://github.com/mrdoob/three.js",
       "description": "JavaScript 3D Library.",
-      "stars": 120600,
-      "forks": 37184,
-      "openIssues": 412,
+      "stars": 121180,
+      "forks": 37294,
+      "openIssues": 407,
       "license": "MIT",
       "language": "JavaScript",
       "topics": [
@@ -2139,13 +2139,12 @@
       ],
       "archived": false,
       "createdAt": "2010-03-23",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "latestRelease": {
         "tag": "r187",
         "date": "2026-10-30"
       },
       "weeklyCommits": [
-        46,
         26,
         23,
         36,
@@ -2196,16 +2195,17 @@
         75,
         86,
         61,
-        74
+        74,
+        71
       ]
     },
     "mxpv/openusd": {
       "fullName": "mxpv/openusd",
       "url": "https://github.com/mxpv/openusd",
       "description": "Native Rust USD library",
-      "stars": 166,
-      "forks": 28,
-      "openIssues": 8,
+      "stars": 169,
+      "forks": 27,
+      "openIssues": 6,
       "license": "MIT",
       "language": "Rust",
       "topics": [
@@ -2217,13 +2217,12 @@
       ],
       "archived": false,
       "createdAt": "2024-01-02",
-      "pushedAt": "2026-12-06",
+      "pushedAt": "2026-12-14",
       "latestRelease": {
         "tag": "v0.9.0",
         "date": "2026-11-20"
       },
       "weeklyCommits": [
-        1,
         2,
         1,
         0,
@@ -2274,7 +2273,8 @@
         22,
         18,
         97,
-        88
+        89,
+        13
       ]
     },
     "needle-tools/usd-viewer": {
@@ -2292,7 +2292,6 @@
       "pushedAt": "2026-12-03",
       "latestRelease": null,
       "weeklyCommits": [
-        0,
         0,
         0,
         0,
@@ -2343,16 +2342,17 @@
         0,
         18,
         38,
-        39
+        39,
+        0
       ]
     },
     "NVIDIA-Omniverse/LearnOpenUSD": {
       "fullName": "NVIDIA-Omniverse/LearnOpenUSD",
       "url": "https://github.com/NVIDIA-Omniverse/LearnOpenUSD",
       "description": "Learning resources for Universal Scene Description (OpenUSD) including tutorials, examples, and reference materials to help developers understand and work with OpenUSD effectively",
-      "stars": 345,
-      "forks": 77,
-      "openIssues": 10,
+      "stars": 347,
+      "forks": 80,
+      "openIssues": 8,
       "license": "Apache-2.0",
       "language": "Python",
       "topics": [
@@ -2362,10 +2362,9 @@
       ],
       "archived": false,
       "createdAt": "2025-07-21",
-      "pushedAt": "2026-12-03",
+      "pushedAt": "2026-12-09",
       "latestRelease": null,
       "weeklyCommits": [
-        2,
         0,
         0,
         0,
@@ -2416,14 +2415,15 @@
         0,
         0,
         1,
-        4
+        4,
+        2
       ]
     },
     "NVIDIA-Omniverse/PhysicalAI-SimReady-Materials": {
       "fullName": "NVIDIA-Omniverse/PhysicalAI-SimReady-Materials",
       "url": "https://github.com/NVIDIA-Omniverse/PhysicalAI-SimReady-Materials",
       "description": "This a open source collection of USD materials and textures using MaterialX",
-      "stars": 72,
+      "stars": 73,
       "forks": 10,
       "openIssues": 1,
       "license": "NOASSERTION",
@@ -2437,7 +2437,6 @@
         "date": "2026-06-12"
       },
       "weeklyCommits": [
-        0,
         0,
         0,
         0,
@@ -2488,6 +2487,7 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
@@ -2503,13 +2503,12 @@
       "topics": [],
       "archived": false,
       "createdAt": "2024-06-19",
-      "pushedAt": "2026-10-07",
+      "pushedAt": "2026-12-14",
       "latestRelease": {
-        "tag": "v3.0.1",
-        "date": "2026-10-07"
+        "tag": "v3.1.0",
+        "date": "2026-12-14"
       },
       "weeklyCommits": [
-        15,
         3,
         0,
         0,
@@ -2553,23 +2552,24 @@
         4,
         8,
         14,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        3,
+        5,
+        6,
+        13,
+        40,
+        14,
+        17,
+        74,
+        10
       ]
     },
     "o3de/o3de": {
       "fullName": "o3de/o3de",
       "url": "https://github.com/o3de/o3de",
       "description": "Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engine that enables developers and content creators to build AAA games, cinema-quality 3D worlds, and high-fidelity simulations without any fees or commercial obligations.",
-      "stars": 9979,
-      "forks": 2608,
-      "openIssues": 3503,
+      "stars": 10003,
+      "forks": 2618,
+      "openIssues": 3502,
       "license": "NOASSERTION",
       "language": "C++",
       "topics": [
@@ -2582,13 +2582,12 @@
       ],
       "archived": false,
       "createdAt": "2021-04-05",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "latestRelease": {
         "tag": "2610.0",
         "date": "2026-11-20"
       },
       "weeklyCommits": [
-        3,
         2,
         0,
         5,
@@ -2639,28 +2638,28 @@
         14,
         26,
         16,
-        30
+        30,
+        13
       ]
     },
     "OpenMoonRay/openmoonray": {
       "fullName": "OpenMoonRay/openmoonray",
       "url": "https://github.com/OpenMoonRay/openmoonray",
       "description": "MoonRay is an open-source, award-winning, state-of-the-art production path tracing renderer, initially developed at DreamWorks and an active member project of the Academy Software Foundation.",
-      "stars": 4769,
-      "forks": 322,
-      "openIssues": 119,
+      "stars": 4774,
+      "forks": 323,
+      "openIssues": 121,
       "license": "Apache-2.0",
       "language": "CMake",
       "topics": [],
       "archived": false,
       "createdAt": "2023-03-14",
-      "pushedAt": "2026-12-04",
+      "pushedAt": "2026-12-10",
       "latestRelease": {
         "tag": "v2026.29.1",
         "date": "2026-07-17"
       },
       "weeklyCommits": [
-        11,
         5,
         0,
         0,
@@ -2710,6 +2709,7 @@
         0,
         0,
         1,
+        0,
         0,
         0
       ]
@@ -2790,8 +2790,8 @@
       "fullName": "pablode/gatling",
       "url": "https://github.com/pablode/gatling",
       "description": "Hydra-enabled GPU path tracer that supports MaterialX and MDL",
-      "stars": 334,
-      "forks": 23,
+      "stars": 335,
+      "forks": 22,
       "openIssues": 2,
       "license": "GPL-3.0",
       "language": "C++",
@@ -2809,13 +2809,12 @@
       ],
       "archived": false,
       "createdAt": "2019-11-11",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-13",
       "latestRelease": {
         "tag": "v0.4",
         "date": "2023-11-18"
       },
       "weeklyCommits": [
-        11,
         28,
         0,
         1,
@@ -2866,7 +2865,8 @@
         7,
         33,
         16,
-        20
+        20,
+        0
       ]
     },
     "pablode/guc": {
@@ -2950,21 +2950,20 @@
       "fullName": "PixarAnimationStudios/OpenUSD",
       "url": "https://github.com/PixarAnimationStudios/OpenUSD",
       "description": "Universal Scene Description",
-      "stars": 7704,
-      "forks": 1490,
-      "openIssues": 1021,
+      "stars": 7725,
+      "forks": 1493,
+      "openIssues": 1013,
       "license": "NOASSERTION",
       "language": "C++",
       "topics": [],
       "archived": false,
       "createdAt": "2016-05-06",
-      "pushedAt": "2026-12-04",
+      "pushedAt": "2026-12-10",
       "latestRelease": {
         "tag": "v26.11.1",
         "date": "2026-10-21"
       },
       "weeklyCommits": [
-        33,
         13,
         7,
         0,
@@ -3015,22 +3014,23 @@
         68,
         36,
         24,
-        45
+        45,
+        63
       ]
     },
     "PixarAnimationStudios/OpenUSD-proposals": {
       "fullName": "PixarAnimationStudios/OpenUSD-proposals",
       "url": "https://github.com/PixarAnimationStudios/OpenUSD-proposals",
       "description": "Share and collaborate on proposals for the advancement of USD",
-      "stars": 169,
+      "stars": 168,
       "forks": 61,
-      "openIssues": 40,
+      "openIssues": 37,
       "license": null,
       "language": "Python",
       "topics": [],
       "archived": false,
       "createdAt": "2022-09-23",
-      "pushedAt": "2026-10-13",
+      "pushedAt": "2026-12-11",
       "latestRelease": null,
       "weeklyCommits": [
         0,
@@ -3050,18 +3050,17 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
         0,
+        2,
+        0,
+        1,
+        1,
         0,
         2,
         0,
         0,
-        1,
+        2,
         2,
         0,
         5,
@@ -3074,24 +3073,25 @@
         4,
         2,
         0,
-        1,
+        2,
         0,
         0,
         1,
+        4,
+        0,
+        7,
         0,
         0,
         0,
         0,
-        0,
-        0,
-        0
+        3
       ]
     },
     "PrismPipeline/QuiltiX": {
       "fullName": "PrismPipeline/QuiltiX",
       "url": "https://github.com/PrismPipeline/QuiltiX",
       "description": "QuiltiX is a graphical node editor to edit, and author MaterialX based materials of 3D assets",
-      "stars": 331,
+      "stars": 333,
       "forks": 42,
       "openIssues": 13,
       "license": "Apache-2.0",
@@ -3178,7 +3178,7 @@
       "fullName": "shapefx/OpenDCC",
       "url": "https://github.com/shapefx/OpenDCC",
       "description": "Extensible, Apache-licensed application framework for building 3D tools with OpenUSD and Qt, tailored for the VFX and animation industry.",
-      "stars": 191,
+      "stars": 192,
       "forks": 19,
       "openIssues": 2,
       "license": "Apache-2.0",
@@ -3189,7 +3189,7 @@
       "pushedAt": "2025-12-08",
       "latestRelease": null,
       "weeklyCommits": [
-        3,
+        0,
         0,
         0,
         0,
@@ -3255,10 +3255,9 @@
       "topics": [],
       "archived": false,
       "createdAt": "2019-10-16",
-      "pushedAt": "2026-10-23",
+      "pushedAt": "2026-12-11",
       "latestRelease": null,
       "weeklyCommits": [
-        0,
         0,
         0,
         0,
@@ -3309,7 +3308,8 @@
         0,
         0,
         0,
-        0
+        0,
+        2
       ]
     },
     "Unity-Technologies/usd-unity-sdk": {
@@ -3389,8 +3389,8 @@
       "url": "https://github.com/usd-wg/assets",
       "description": "USD Working Group assets",
       "stars": 329,
-      "forks": 53,
-      "openIssues": 30,
+      "forks": 54,
+      "openIssues": 31,
       "license": "Apache-2.0",
       "language": "Python",
       "topics": [],
@@ -3399,7 +3399,6 @@
       "pushedAt": "2026-10-29",
       "latestRelease": null,
       "weeklyCommits": [
-        0,
         0,
         0,
         0,
@@ -3450,6 +3449,7 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
@@ -3459,7 +3459,7 @@
       "description": "USD Addon for AYON.",
       "stars": 13,
       "forks": 7,
-      "openIssues": 19,
+      "openIssues": 20,
       "license": "Apache-2.0",
       "language": "Python",
       "topics": [
@@ -3470,13 +3470,12 @@
       ],
       "archived": false,
       "createdAt": "2023-06-26",
-      "pushedAt": "2026-10-26",
+      "pushedAt": "2026-12-11",
       "latestRelease": {
         "tag": "0.1.9",
         "date": "2026-10-07"
       },
       "weeklyCommits": [
-        7,
         2,
         0,
         0,
@@ -3527,7 +3526,8 @@
         0,
         0,
         0,
-        0
+        0,
+        5
       ]
     }
   }
